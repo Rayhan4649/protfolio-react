@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 
 const Hero = () => {
     return (
@@ -14,6 +15,7 @@ const Hero = () => {
 
                 {/* Text Content */}
                 <div className="order-2 md:order-1 text-center md:text-left">
+
                     <motion.h4
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -29,7 +31,7 @@ const Hero = () => {
                         transition={{ duration: 0.5, delay: 0.1 }}
                         className="text-5xl md:text-7xl font-bold text-slate-900 dark:text-white mb-6 leading-tight"
                     >
-                        Rayhan uddin
+                        Rayhan Uddin
                     </motion.h1>
 
                     <motion.h2
@@ -47,7 +49,7 @@ const Hero = () => {
                         transition={{ duration: 0.5, delay: 0.3 }}
                         className="text-lg text-slate-600 dark:text-slate-400 max-w-lg mx-auto md:mx-0 mb-8"
                     >
-                        I build exceptional digital experiences. Currently focused on building accessible, human-centered products using modern web technologies.
+                        Experienced PHP Laravel developer skilled in MySQL, Tailwind CSS, Vue.js, Nuxt.js, RESTful APIs, and more. Dedicated to building efficient, scalable, and user-friendly solutions.
                     </motion.p>
 
                     <motion.div
@@ -56,8 +58,14 @@ const Hero = () => {
                         transition={{ duration: 0.5, delay: 0.4 }}
                         className="flex flex-wrap gap-4 justify-center md:justify-start"
                     >
-                        <a href="#projects" className="btn btn-primary">Check out my work</a>
-                        <a href="#contact" className="btn btn-outline">Contact Me</a>
+                        {/* Resume Button */}
+                        <Link to="/resume" className="btn btn-primary">
+                            View Resume
+                        </Link>
+
+                        <a href="#projects" className="btn btn-outline">
+                            View Projects
+                        </a>
                     </motion.div>
 
                     <motion.div
@@ -72,7 +80,7 @@ const Hero = () => {
                     </motion.div>
                 </div>
 
-                {/* Image/Graphic Content */}
+                {/* Image / Blob */}
                 <motion.div
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -81,7 +89,6 @@ const Hero = () => {
                 >
                     <div className="relative w-64 h-64 md:w-96 md:h-96">
                         <div className="absolute inset-0 bg-gradient-to-tr from-primary-600 to-purple-600 rounded-[30%_70%_70%_30%_/_30%_30%_70%_70%] animate-blob opacity-70"></div>
-                        {/* Placeholder for User Image if needed, currently abstract blob */}
                     </div>
                 </motion.div>
 

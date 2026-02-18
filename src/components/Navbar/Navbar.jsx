@@ -7,10 +7,11 @@ const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     const links = [
-        { name: 'About', href: '#hero' },
-        { name: 'Skills', href: '#skills' },
-        { name: 'Projects', href: '#projects' },
-        { name: 'Contact', href: '#contact' },
+        { name: 'About', href: '/#hero' },
+        { name: 'Skills', href: '/#skills' },
+        { name: 'Projects', href: '/#projects' },
+        { name: 'Contact', href: '/#contact' },
+        { name: 'Resume', href: '/resume' },
     ];
 
     const sidebarVariants = {

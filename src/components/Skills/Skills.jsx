@@ -9,10 +9,12 @@ const skillsData = [
         skills: [
             { name: "Vue.js", icon: FaVuejs, color: "text-emerald-500" },
             { name: "Nuxt.js", icon: SiNuxtdotjs, color: "text-green-500" },
-            { name: "Tailwind", icon: SiTailwindcss, color: "text-cyan-400" },        
+            { name: "Alpine.js", icon: FaCode, color: "text-blue-400" },
+            { name: "jQuery", icon: FaJs, color: "text-blue-600" },
+            { name: "Tailwind", icon: SiTailwindcss, color: "text-cyan-400" },
             { name: "JavaScript", icon: FaJs, color: "text-yellow-400" },
             { name: "React", icon: FaReact, color: "text-blue-400" },
-            { name: "TypeScript", icon: SiTypescript, color: "text-blue-500" },            
+            { name: "TypeScript", icon: SiTypescript, color: "text-blue-500" },
         ]
     },
     {

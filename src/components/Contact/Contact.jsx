@@ -24,7 +24,7 @@ const Contact = () => {
       message: e.target.message.value,
       timestamp: new Date().toISOString(),
     };
- toast.success(`Thanks for your message, ${formData.name}`);
+    toast.success(`Thanks for your message, ${formData.name}`);
     if (!validateEmail(formData.email)) {
       toast.error("Please enter a valid email address.");
       return;
@@ -56,11 +56,11 @@ const Contact = () => {
         body: JSON.stringify(updatedMessages),
       });
 
-     // toast.success(`Thanks for your message, ${formData.name}`);
+      // toast.success(`Thanks for your message, ${formData.name}`);
       e.target.reset();
     } catch (error) {
       //console.error("Error saving message:", error);
-     // toast.error("Something went wrong. Please try again.");
+      // toast.error("Something went wrong. Please try again.");
     }
 
     setIsLoading(false);
@@ -102,7 +102,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-slate-800 dark:text-white">Location</h4>
-                  <p className="text-slate-600 dark:text-slate-400">Panthapath, Dhaka, Bangladesh</p>
+                  <p className="text-slate-600 dark:text-slate-400">Dhaka, Bangladesh</p>
                 </div>
               </div>
             </div>
